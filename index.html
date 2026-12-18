@@ -32,7 +32,6 @@
 <main>
 <section id="top" class="wrap hero">
   <div class="stack">
-    <span class="mono muted">// Android engineer · Nairobi, Kenya</span>
     <h1>Hi, I'm Josphat. I write Kotlin for people <em>on the move</em> and people <em>in the field</em>.</h1>
     <p class="lead">I'm an Android engineer at Little. Before that I built tools for agronomists and field teams at Gror. I like clean, modular, testable code, and apps that still feel fast on low-end devices.</p>
     <div class="row">
@@ -74,6 +73,14 @@
         <a href="https://play.google.com/store/apps/details?id=com.craftsilicon.littlecabrider" target="_blank" rel="noopener">Google Play ↗</a>
       </article>
       <article class="proj">
+        <img src="assets/rfit.png" alt="R-Fit trainee and trainer app screens" class="shot" loading="lazy">
+        <div class="stack-sm"><h3>R-Fit · Trainee and Trainer apps</h3><p>A fitness platform for Resarv. One Kotlin Multiplatform codebase ships two Android apps: trainees find gyms, book slots and pay with M-Pesa, and trainers manage bookings, plan programmes and follow their clients' progress.</p><span class="mono muted small">KMP · Compose · Room · M-Pesa</span></div>
+        <div class="proj-links">
+          <a href="https://play.google.com/store/apps/details?id=com.resarv.rfit.trainee" target="_blank" rel="noopener">Trainee app ↗</a>
+          <a href="https://play.google.com/store/apps/details?id=com.resarv.rfit.trainer" target="_blank" rel="noopener">Trainer app ↗</a>
+        </div>
+      </article>
+      <article class="proj">
         <img src="assets/droidcon.png" alt="Droidcon Kenya app screens" class="shot" loading="lazy">
         <div class="stack-sm"><h3>Droidcon Kenya app</h3><p>The conference app for Droidcon Kenya. It's open source, and I contributed to the Kotlin codebase.</p><span class="mono muted small">Kotlin · Compose · open source</span></div>
         <a href="https://play.google.com/store/apps/details?id=ke.droidcon.kotlin" target="_blank" rel="noopener">Google Play ↗</a>
@@ -107,14 +114,14 @@
     <div class="certs"><span>AWS AI Practitioner</span><span>AWS Cloud Practitioner</span><span>Azure Fundamentals</span><span>BSc CS · UoPeople '26</span></div>
   </div>
 <pre class="code mono dark-card"><span class="b">dependencies</span> {
-  <span class="o">implementation</span>(<span class="g">"kotlin"</span>)  <span class="c">// + coroutines, flow</span>
+  <span class="o">implementation</span>(<span class="g">"kotlin"</span>)
   <span class="o">implementation</span>(<span class="g">"jetpack-compose"</span>)
   <span class="o">implementation</span>(<span class="g">"kotlin-multiplatform"</span>)
-  <span class="o">implementation</span>(<span class="g">"hilt"</span>)  <span class="c">// or koin</span>
-  <span class="o">implementation</span>(<span class="g">"mvvm"</span>)  <span class="c">// + navigation, paging</span>
+  <span class="o">implementation</span>(<span class="g">"hilt"</span>)
+  <span class="o">implementation</span>(<span class="g">"mvvm"</span>)
   <span class="o">implementation</span>(<span class="g">"firebase"</span>)
-  <span class="o">testImplementation</span>(<span class="g">"junit"</span>)  <span class="c">// + espresso</span>
-  <span class="o">lintChecks</span>(<span class="g">"ktlint"</span>)  <span class="c">// + ci/cd</span>
+  <span class="o">testImplementation</span>(<span class="g">"junit"</span>)
+  <span class="o">lintChecks</span>(<span class="g">"ktlint"</span>)
 }
 <span class="g">BUILD SUCCESSFUL in 4s</span></pre>
 </section>
