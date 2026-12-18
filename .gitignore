@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Local env and deploy tooling
+.env*
+.vercel/
+.netlify/
+.wrangler/
