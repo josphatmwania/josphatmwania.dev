@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Josphat Mwania · Android Engineer</title>
+<meta name="description" content="Josphat Mwania, Android engineer in Nairobi. Kotlin, Jetpack Compose, KMP.">
+<meta property="og:title" content="Josphat Mwania · Android Engineer">
+<meta property="og:description" content="I write Kotlin for people on the move and people in the field.">
+<meta property="og:url" content="https://josphatmwania.dev">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2316160F'/><text x='16' y='22' font-family='monospace' font-size='16' fill='%233DDC84' text-anchor='middle'>~/</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&family=Fragment+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a href="#top" class="mono brand"><span class="g">~/</span>josphat <span class="tag">main</span></a>
+    <nav class="mono" id="nav">
+      <a href="#projects">projects</a><a href="#changelog">changelog</a><a href="#gradle">build.gradle</a><a href="#hello">say hello</a>
+    </nav>
+    <div class="actions">
+      <button class="icon" id="theme" aria-label="Toggle dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <button class="icon menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="top" class="wrap hero">
+  <div class="stack">
+    <span class="mono muted">// Android engineer · Nairobi, Kenya</span>
+    <h1>Hi, I'm Josphat. I write Kotlin for people <em>on the move</em> and people <em>in the field</em>.</h1>
+    <p class="lead">I'm an Android engineer at Little. Before that I built tools for agronomists and field teams at Gror. I like clean, modular, testable code, and apps that still feel fast on low-end devices.</p>
+    <div class="row">
+      <a class="btn solid" href="#projects">View projects ↓</a>
+      <a class="btn" href="Josphat-Mwania-CV.pdf" download>Download CV</a>
+    </div>
+  </div>
+  <div class="ide">
+    <div class="ide-bar mono"><span>Josphat.kt</span><span class="g">▶ Run</span></div>
+    <div class="ide-body">
+<pre class="code mono"><span class="y">@Preview</span>
+<span class="y">@Composable</span>
+<span class="o">fun</span> <span class="b">Josphat</span>() =
+  <span class="b">Engineer</span>(
+    now = <span class="g">"Little"</span>,
+    then = <span class="g">"Gror"</span>,
+    writes = <span class="g">"Kotlin"</span>,
+    ui = <span class="g">"Compose"</span>,
+  )</pre>
+      <div class="preview">
+        <span class="mono muted small">Preview</span>
+        <div class="pcard">
+          <img src="assets/me.jpg" alt="Josphat Mwania" class="avatar" width="56" height="56" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'avatar',textContent:'JM'}))">
+          <strong>Josphat Mwania</strong><span class="muted">Android Engineer</span>
+          <div class="pills mono"><span>Kotlin</span><span>Compose</span><span>KMP</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="band">
+  <div class="wrap stack-lg">
+    <header class="sec-head"><span class="mono g2">01 · projects/</span><h2>Apps with my commits in them</h2></header>
+    <div class="list">
+      <article class="proj">
+        <img src="assets/little.png" alt="Little rider app screens" class="shot" loading="lazy">
+        <div class="stack-sm"><h3>Little · Rider app</h3><p>A ride-hailing app used across Kenya. I work on rider features in Kotlin and Compose, together with product, design and backend.</p><span class="mono muted small">Kotlin · Compose · MVVM</span></div>
+        <a href="https://play.google.com/store/apps/details?id=com.craftsilicon.littlecabrider" target="_blank" rel="noopener">Google Play ↗</a>
+      </article>
+      <article class="proj">
+        <img src="assets/droidcon.png" alt="Droidcon Kenya app screens" class="shot" loading="lazy">
+        <div class="stack-sm"><h3>Droidcon Kenya app</h3><p>The conference app for Droidcon Kenya. It's open source, and I contributed to the Kotlin codebase.</p><span class="mono muted small">Kotlin · Compose · open source</span></div>
+        <a href="https://play.google.com/store/apps/details?id=ke.droidcon.kotlin" target="_blank" rel="noopener">Google Play ↗</a>
+      </article>
+      <article class="proj">
+        <img src="assets/gror.png" alt="Gror field operations app screens" class="shot" loading="lazy">
+        <div class="stack-sm"><h3>Gror · Field operations</h3><p>An internal app for Grain Connect's agronomists and field teams. Automation saved them manual work, and a performance pass made it fast enough for the budget phones they carry.</p><span class="mono muted small">Kotlin · Hilt · performance</span></div>
+        <a href="#changelog">See v3 ↓</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="changelog" class="band alt">
+  <div class="wrap split">
+    <header class="sec-head"><span class="mono g2">02 · CHANGELOG.md</span><h2>Changelog</h2><p class="muted">My career as release notes, newest first.</p></header>
+    <ol class="log">
+      <li><span class="v now mono">v4</span><div><div class="lh"><h3>Software Engineer, Android · Little</h3><span class="mono muted small">Mar 2025 → now</span></div><p class="mono notes">+ Building and maintaining Little's Android apps<br>+ Shipping with product, design and backend in a fast-moving team</p></div></li>
+      <li><span class="v mono">v3</span><div><div class="lh"><h3>Software Engineer, Android · Grain Connect (Gror)</h3><span class="mono muted small">Sep 2023 → Dec 2024</span></div><p class="mono notes">+ In-app automation: team productivity up 25%<br>~ Refactor: load times down 20%, less memory on low-end devices<br>+ Features designed with agronomists and field ops</p></div></li>
+      <li><span class="v mono">v2</span><div><div class="lh"><h3>Google Africa Developer Scholarship · Kotlin</h3><span class="mono muted small">2022 → 2023</span></div><p class="mono notes">~ Migrated from Java to Kotlin</p></div></li>
+      <li><span class="v mono">v1</span><div><div class="lh"><h3>Mobile Development · Moringa School</h3><span class="mono muted small">2021 → 2022</span></div><p class="mono notes">+ Initial commit: Java and XML</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="gradle" class="wrap split gradle">
+  <div class="stack">
+    <span class="mono g2">03 · build.gradle.kts</span>
+    <h2>What's in my build.gradle</h2>
+    <p class="muted">My stack, written the way I'd write it in Android Studio.</p>
+    <div class="certs"><span>AWS AI Practitioner</span><span>AWS Cloud Practitioner</span><span>Azure Fundamentals</span><span>BSc CS · UoPeople '26</span></div>
+  </div>
+<pre class="code mono dark-card"><span class="b">dependencies</span> {
+  <span class="o">implementation</span>(<span class="g">"kotlin"</span>)  <span class="c">// + coroutines, flow</span>
+  <span class="o">implementation</span>(<span class="g">"jetpack-compose"</span>)
+  <span class="o">implementation</span>(<span class="g">"kotlin-multiplatform"</span>)
+  <span class="o">implementation</span>(<span class="g">"hilt"</span>)  <span class="c">// or koin</span>
+  <span class="o">implementation</span>(<span class="g">"mvvm"</span>)  <span class="c">// + navigation, paging</span>
+  <span class="o">implementation</span>(<span class="g">"firebase"</span>)
+  <span class="o">testImplementation</span>(<span class="g">"junit"</span>)  <span class="c">// + espresso</span>
+  <span class="o">lintChecks</span>(<span class="g">"ktlint"</span>)  <span class="c">// + ci/cd</span>
+}
+<span class="g">BUILD SUCCESSFUL in 4s</span></pre>
+</section>
+</main>
+
+<footer id="hello" class="hello">
+  <div class="wrap split end">
+    <div class="stack">
+      <span class="mono g">04 · say hello</span>
+      <h2 class="big">Say hello.</h2>
+      <p class="soft">Hiring for Android, or have an app idea you want to talk through? My inbox is open.</p>
+    </div>
+    <div class="links">
+      <a class="primary" href="mailto:josphatmwania237@gmail.com">Email me <span class="mono small">josphatmwania237@gmail.com</span></a>
+      <a href="https://www.linkedin.com/in/josphat-mwania/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+      <a href="https://github.com/josphatmwania/" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+    </div>
+  </div>
+  <div class="wrap mono foot"><span>Josphat Mwania · Nairobi · <span id="yr">2026</span></span><span>Built by hand · <a href="https://github.com/josphatmwania/">view source ↗</a></span></div>
+</footer>
+
+<script>
+const r=document.documentElement,t=document.getElementById('theme'),m=document.getElementById('menu'),n=document.getElementById('nav');
+t.onclick=()=>{r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';localStorage.theme=r.dataset.theme};
+m.onclick=()=>{const o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)};
+n.onclick=e=>{if(e.target.tagName==='A'){n.classList.remove('open');m.setAttribute('aria-expanded',false)}};
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
