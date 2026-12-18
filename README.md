@@ -27,6 +27,7 @@ The page expects these files in `assets/`:
 |----------------|-----------------------------|
 | `me.jpg`       | photo in the hero preview   |
 | `little.png`   | Little rider app screenshot |
+| `rfit.png`     | R-Fit trainee and trainer   |
 | `droidcon.png` | Droidcon Kenya screenshot   |
 | `gror.png`     | Gror field app screenshot   |
 
